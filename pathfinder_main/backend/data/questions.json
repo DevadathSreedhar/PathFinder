@@ -1,0 +1,174 @@
+[
+  {
+    "id": "L1_001",
+    "layer": 1,
+    "category": "LAYER_1",
+    "is_adaptive": false,
+    "mandatory": false,
+    "text": "What do you enjoy doing with your free time, and what is it about that activity that pulls you in?",
+    "target_signals": ["hands_on_inclination", "abstraction_preference", "bio_affinity", "people_orientation", "creative_expression", "outdoor_preference"],
+    "skip_if_signals_present": [],
+    "follow_up": false
+  },
+  {
+    "id": "L2_001",
+    "layer": 2,
+    "category": "LAYER_2",
+    "is_adaptive": false,
+    "mandatory": false,
+    "text": "Which subjects do you find yourself enjoying or naturally good at — and which ones feel like a chore?",
+    "target_signals": ["math_affinity", "physics_affinity", "biology_affinity", "chemistry_affinity", "language_affinity"],
+    "skip_if_signals_present": [],
+    "follow_up": false
+  },
+  {
+    "id": "L3_001",
+    "layer": 3,
+    "category": "LAYER_3",
+    "is_adaptive": false,
+    "mandatory": false,
+    "text": "When something's broken or confusing, what's your instinct — fix it yourself, figure out why it happened, or help whoever's affected by it?",
+    "target_signals": ["mechanical_aptitude", "logical_abstract_reasoning", "people_orientation"],
+    "skip_if_signals_present": [],
+    "follow_up": false
+  },
+  {
+    "id": "L4_001",
+    "layer": 4,
+    "category": "LAYER_4",
+    "is_adaptive": false,
+    "mandatory": false,
+    "text": "If you could build, design, or make anything — no constraints — what would excite you most?",
+    "target_signals": ["software_exposure", "circuit_interest", "machine_systems_interest", "structural_infrastructure_interest", "caregiving_interest"],
+    "skip_if_signals_present": [],
+    "follow_up": false
+  },
+  {
+    "id": "L5_001",
+    "layer": 5,
+    "category": "LAYER_5",
+    "is_adaptive": false,
+    "mandatory": false,
+    "text": "Picture your future workday — is it mostly about people, mostly about machines or data, or a mix of both?",
+    "target_signals": ["people_orientation", "systems_thinking"],
+    "skip_if_signals_present": [],
+    "follow_up": false
+  },
+  {
+    "id": "L6_001",
+    "layer": 6,
+    "category": "LAYER_6",
+    "is_adaptive": false,
+    "mandatory": false,
+    "text": "Do you get more satisfaction from working with your hands on something physical, or working through ideas, logic, or numbers?",
+    "target_signals": ["abstraction_preference", "hands_on_inclination"],
+    "skip_if_signals_present": ["hands_on_inclination", "abstraction_preference"],
+    "follow_up": false
+  },
+  {
+    "id": "L7_001",
+    "layer": 7,
+    "category": "LAYER_7",
+    "is_adaptive": false,
+    "mandatory": false,
+    "text": "Have you had any hands-on experience already — writing code, tinkering with electronics, building something, shadowing in a hospital, volunteering in any field?",
+    "target_signals": ["software_exposure", "circuit_interest", "machine_systems_interest", "clinical_exposure"],
+    "skip_if_signals_present": [],
+    "follow_up": false
+  },
+  {
+    "id": "L8_CS",
+    "layer": 8,
+    "category": "LAYER_8",
+    "is_adaptive": true,
+    "mandatory": true,
+    "text": "What's more satisfying to you — solving a tricky logic puzzle, or building something that other people actually use every day?",
+    "target_signals": ["abstraction_preference", "software_exposure"],
+    "skip_if_signals_present": [],
+    "templates_by_branch": {
+      "CS": "What's more satisfying — solving a tricky logic puzzle, or building something other people actually use?",
+      "Electronics": "Would you rather design the circuit, or build the device that uses it?",
+      "Mechanical": "Engines and machines, or buildings and infrastructure — which pulls at you more?",
+      "Civil": "Engines and machines, or buildings and infrastructure — which pulls at you more?",
+      "Medical": "Could you handle years of intensive study and high-pressure situations for the chance to treat people directly?"
+    },
+    "follow_up": false
+  },
+  {
+    "id": "L9_001",
+    "layer": 9,
+    "category": "LAYER_9",
+    "is_adaptive": false,
+    "mandatory": true,
+    "text": "How do you feel about the day-to-day reality of your chosen field — long years of study, fieldwork vs lab vs desk work, working solo vs in a team, handling pressure?",
+    "target_signals": ["study_duration_tolerance", "fieldwork_preference", "lab_preference", "stress_tolerance"],
+    "skip_if_signals_present": [],
+    "follow_up": false
+  },
+  {
+    "id": "L10_001",
+    "layer": 10,
+    "category": "LAYER_10",
+    "is_adaptive": true,
+    "mandatory": true,
+    "text": "It sounds like {branch} fits you well, mainly because of {reason_1} and {reason_2}. Does that feel right — or is there something that would change your mind?",
+    "target_signals": [],
+    "skip_if_signals_present": [],
+    "follow_up": false
+  },
+  {
+    "id": "RANK_001",
+    "layer": null,
+    "category": "RANK",
+    "is_adaptive": false,
+    "mandatory": false,
+    "text": "What is your JEE Main rank or percentile? If you have JEE Advanced rank, share that too. Alternatively, if you've appeared for a state entrance exam, share your rank and exam name.",
+    "target_signals": [],
+    "skip_if_signals_present": [],
+    "follow_up": false
+  },
+  {
+    "id": "BUDGET_001",
+    "layer": null,
+    "category": "BUDGET",
+    "is_adaptive": false,
+    "mandatory": false,
+    "text": "What is your family's annual budget for college fees? Choose the range that fits best: under ₹2 lakh/year, ₹2–5 lakh/year, or above ₹5 lakh/year.",
+    "target_signals": [],
+    "skip_if_signals_present": [],
+    "follow_up": false
+  },
+  {
+    "id": "LOC_001",
+    "layer": null,
+    "category": "LOCATION",
+    "is_adaptive": false,
+    "mandatory": false,
+    "text": "Do you have a preferred state or city for college? Are you open to relocating anywhere in India, or do you have restrictions?",
+    "target_signals": [],
+    "skip_if_signals_present": [],
+    "follow_up": false
+  },
+  {
+    "id": "TIE_001",
+    "layer": null,
+    "category": "TIE_BREAKER",
+    "is_adaptive": false,
+    "mandatory": false,
+    "text": "Your scores are close between two branches. If you imagine yourself 5 years into your career, which project would make you prouder — building software that millions use, or designing a physical structure or machine that people can see and touch?",
+    "target_signals": [],
+    "skip_if_signals_present": [],
+    "follow_up": false
+  },
+  {
+    "id": "CONF_001",
+    "layer": null,
+    "category": "CONFIRMATION",
+    "is_adaptive": false,
+    "mandatory": true,
+    "text": "Here's what I've understood about you so far. I'll now generate your personalised college recommendations based on your profile. Does anything look incorrect that you'd like to update before I finalise?",
+    "target_signals": [],
+    "skip_if_signals_present": [],
+    "follow_up": false
+  }
+]

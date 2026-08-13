@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-body: "Public Sans", "Segoe UI", sans-serif;
+
+  --color-ink: #14110f;
+  --color-paper: #f6f1e7;
+  --color-paper-dim: #ece4d3;
+  --color-clay: #c4632f;
+  --color-clay-dark: #a14e22;
+  --color-moss: #4a5d3a;
+  --color-moss-light: #6f8c57;
+  --color-indigo: #2d3b55;
+  --color-gold: #d4a635;
+  --color-line: #d8cdb6;
+}
+
+@layer base {
+  html, body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+  }
+
+  ::selection {
+    background: var(--color-clay);
+    color: var(--color-paper);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .texture-grain {
+    background-image: radial-gradient(circle at 1px 1px, rgba(20,17,15,0.06) 1px, transparent 0);
+    background-size: 18px 18px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: var(--color-line);
+    border-radius: 3px;
+  }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-rise {
+  animation: rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+.animate-pulse-soft {
+  animation: pulse-soft 1.4s ease-in-out infinite;
+}

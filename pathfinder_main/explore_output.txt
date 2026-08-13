@@ -1,0 +1,44 @@
+--- KCET_2024_mock.csv ---
+No clear header found in top 50 lines.
+Row 0: 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,Year,Exam
+Row 1: "AI Artificial
+Row 2: Intelligence",--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,2024,KCET
+
+--- KCET_2024_Mock_Eng_General.csv ---
+No clear header found in top 50 lines.
+Row 0: 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,Year,Round,Exam
+Row 1: "AI Artificial
+Row 2: Intelligence",--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,2024,Mock_Eng_General,KCET
+
+--- NEET_2021_R2.csv ---
+Header found at row 12: SNo,Rank,"Allotted
+Data row: Quota",Allotted Institute,Course,"Alloted
+
+--- NEET_2021_R3_Final.csv ---
+Header found at row 21: SNo,Rank,"Allotted
+Data row: Quota","Allotted
+
+--- NEET_2022_R3_Final.csv ---
+Header found at row 28: SNo,Rank,"Allotted
+Data row: Quota","Allotted
+
+--- NEET_2023_R1.csv ---
+Header found at row 21: SNo,Rank,Allotted Quota,Allotted Institute,Course,"Alloted
+Data row: Category","Candidate
+
+--- NEET_2023_R3_Final.csv ---
+Header found at row 26: SNo,Rank,"Allotted
+Data row: Quota","Allotted
+
+--- NEET_2024_R1.csv ---
+Header found at row 25: SNo,Rank,Allotted Quota,Allotted Institute,Course,"Alloted
+Data row: Category","Candidate
+
+--- NEET_2024_R2.csv ---
+Header found at row 26: SNo,Rank,"Allotted
+Data row: Quota","Allotted
+
+--- NEET_2024_R3_Final.csv ---
+Header found at row 30: Rank,"Allotted
+Data row: Quota","Allotted
+
